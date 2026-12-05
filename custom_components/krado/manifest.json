@@ -1,6 +1,9 @@
 {
   "domain": "krado",
   "name": "Krado",
+  "categories": [
+    "garden_plants"
+  ],
   "codeowners": [
     "@natekspencer"
   ],
